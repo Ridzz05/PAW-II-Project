@@ -30,6 +30,7 @@ http://localhost:5173/
 Buka alamat tersebut melalui browser untuk melihat tampilan aplikasi frontend.
 
 7. Menjalankan Backend
+
 Jalankan juga bagian backend untuk menjalankan frontend, dengan menjalankan perintah
 PS D:\PAW 2 SI5B\PAW-II-Project> npm install
 
